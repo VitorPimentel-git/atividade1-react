@@ -1,0 +1,10 @@
+:root{
+    --primary-color:white;
+    --secondary-color:black;
+    --color-fundo:darkgrey;
+    --font-family:'Helvtica Neue', sans-serif;
+    --font-size-base:16px;
+    --spacing-unit:8px;
+    --botão-entrar:black;
+    --botão-texto:white;
+}
