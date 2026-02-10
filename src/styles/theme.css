@@ -1,10 +1,17 @@
 :root{
-    --primary-color:white;
+    --primary-color: #222222;
     --secondary-color:black;
-    --color-fundo:darkgrey;
+    --color-texto:white;
     --font-family:'Helvtica Neue', sans-serif;
     --font-size-base:16px;
     --spacing-unit:8px;
     --botão-entrar:black;
     --botão-texto:white;
+    --botao-informacao: black;
+    --resposta: white;
+    --coluna: column;
+    --display: flex;
+    --gap: 10px;
+    --largura: 200px;
 }
+ 

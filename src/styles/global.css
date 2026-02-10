@@ -1,15 +1,37 @@
+main{
+    background-color: var(--primary-color);
+}
+
 h1{
-    color:var(--primary-color);
+    color:var(--color-texto);
     font-family: var(--font-family);
 }
 h2{
-    color: var(--secondary-color);
+    color: var(--color-texto);
     font-size: var(--font-size-base);
 }
 body{
-    background-color: var(--color-fundo);
+    background-color: var(--primary-color);
+    color: var(--color-texto);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
 }
 button{
     background-color: var(--botão-entrar);
     color: var(--botão-texto);
+    display: flex;
+    width: 200px;
+   
 }
+input{
+    background-color: var(--botao-informacao);
+    color: var(--resposta);
+    display: flex;
+    width: 200px;
+  
+}
+
