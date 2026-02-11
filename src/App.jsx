@@ -5,12 +5,16 @@ export function App() {
   return(
    <>
    <main>
-    <h1>Seja bem vindo fiel torcedor!! 🦅</h1>
-    <h2>Página de Login</h2>
+    <div>
+      <h1>Seja bem vindo fiel torcedor!! 🦅</h1>
+<div>
     <input type="text" placeholder="Usuário" required/>
-    <input type="text" placeholder="Senha" required />
-    <button type='submit'>Entrar</button></main>
-   
+<input type="password" placeholder='Senha' />
+    <button type='submit'>Entrar</button>
+    </div>
+    </div>
+    </main>
+    
    </>
   )
    
